@@ -1,0 +1,494 @@
+[
+  {
+    "id": "r1",
+    "title": "Tomato Basil Pasta",
+    "cuisine": "Italian",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "basil",
+      "olive oil",
+      "garlic",
+      "salt",
+      "pepper"
+    ],
+    "steps": [
+      "Boil pasta",
+      "Saut\u00e9 garlic & tomato",
+      "Toss pasta with sauce & basil"
+    ],
+    "calories": 420,
+    "protein_g": 12,
+    "difficulty": "easy",
+    "time_mins": 25,
+    "servings": 2,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r2",
+    "title": "Chicken Stir Fry",
+    "cuisine": "Asian",
+    "ingredients": [
+      "chicken",
+      "soy sauce",
+      "bell pepper",
+      "onion",
+      "garlic",
+      "oil"
+    ],
+    "steps": [
+      "Slice chicken",
+      "Stir-fry vegetables",
+      "Add chicken & sauce"
+    ],
+    "calories": 480,
+    "protein_g": 35,
+    "difficulty": "medium",
+    "time_mins": 30,
+    "servings": 2,
+    "diet": []
+  },
+  {
+    "id": "r3",
+    "title": "Chickpea Salad",
+    "cuisine": "Mediterranean",
+    "ingredients": [
+      "chickpeas",
+      "cucumber",
+      "tomato",
+      "olive oil",
+      "lemon",
+      "salt"
+    ],
+    "steps": [
+      "Mix chopped veg & chickpeas",
+      "Dress with oil & lemon"
+    ],
+    "calories": 320,
+    "protein_g": 15,
+    "difficulty": "easy",
+    "time_mins": 10,
+    "servings": 2,
+    "diet": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r4",
+    "title": "Omelette",
+    "cuisine": "Universal",
+    "ingredients": [
+      "eggs",
+      "milk",
+      "salt",
+      "pepper",
+      "butter"
+    ],
+    "steps": [
+      "Beat eggs",
+      "Cook in pan with butter"
+    ],
+    "calories": 240,
+    "protein_g": 14,
+    "difficulty": "easy",
+    "time_mins": 10,
+    "servings": 1,
+    "diet": [
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r5",
+    "title": "Pancakes",
+    "cuisine": "American",
+    "ingredients": [
+      "flour",
+      "milk",
+      "egg",
+      "baking powder",
+      "salt",
+      "sugar",
+      "butter"
+    ],
+    "steps": [
+      "Mix batter",
+      "Fry pancakes on pan"
+    ],
+    "calories": 520,
+    "protein_g": 10,
+    "difficulty": "easy",
+    "time_mins": 20,
+    "servings": 3,
+    "diet": []
+  },
+  {
+    "id": "r6",
+    "title": "Lentil Soup",
+    "cuisine": "Middle Eastern",
+    "ingredients": [
+      "lentils",
+      "onion",
+      "carrot",
+      "celery",
+      "garlic",
+      "tomato",
+      "spices"
+    ],
+    "steps": [
+      "Saut\u00e9 veg",
+      "Add lentils & water",
+      "Simmer until cooked"
+    ],
+    "calories": 260,
+    "protein_g": 18,
+    "difficulty": "easy",
+    "time_mins": 40,
+    "servings": 4,
+    "diet": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r7",
+    "title": "Grilled Cheese Sandwich",
+    "cuisine": "American",
+    "ingredients": [
+      "bread",
+      "cheddar",
+      "butter"
+    ],
+    "steps": [
+      "Butter bread",
+      "Add cheese",
+      "Grill until golden"
+    ],
+    "calories": 450,
+    "protein_g": 16,
+    "difficulty": "easy",
+    "time_mins": 10,
+    "servings": 1,
+    "diet": []
+  },
+  {
+    "id": "r8",
+    "title": "Quinoa Bowl",
+    "cuisine": "Healthy",
+    "ingredients": [
+      "quinoa",
+      "avocado",
+      "tomato",
+      "cucumber",
+      "olive oil",
+      "lemon"
+    ],
+    "steps": [
+      "Cook quinoa",
+      "Assemble bowl with chopped veg & dressing"
+    ],
+    "calories": 380,
+    "protein_g": 12,
+    "difficulty": "easy",
+    "time_mins": 25,
+    "servings": 2,
+    "diet": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r9",
+    "title": "Beef Tacos",
+    "cuisine": "Mexican",
+    "ingredients": [
+      "beef",
+      "taco shells",
+      "lettuce",
+      "tomato",
+      "cheese",
+      "salsa"
+    ],
+    "steps": [
+      "Cook beef with spices",
+      "Assemble tacos"
+    ],
+    "calories": 600,
+    "protein_g": 30,
+    "difficulty": "medium",
+    "time_mins": 30,
+    "servings": 3,
+    "diet": []
+  },
+  {
+    "id": "r10",
+    "title": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "cream",
+      "butter",
+      "spices"
+    ],
+    "steps": [
+      "Make tomato gravy",
+      "Add paneer & cream"
+    ],
+    "calories": 650,
+    "protein_g": 20,
+    "difficulty": "medium",
+    "time_mins": 40,
+    "servings": 3,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r11",
+    "title": "Veg Fried Rice",
+    "cuisine": "Asian",
+    "ingredients": [
+      "rice",
+      "mixed vegetables",
+      "soy sauce",
+      "oil",
+      "garlic",
+      "egg"
+    ],
+    "steps": [
+      "Cook rice",
+      "Stir-fry veg & egg",
+      "Add rice & sauce"
+    ],
+    "calories": 520,
+    "protein_g": 12,
+    "difficulty": "easy",
+    "time_mins": 25,
+    "servings": 3,
+    "diet": []
+  },
+  {
+    "id": "r12",
+    "title": "Greek Yogurt Parfait",
+    "cuisine": "Healthy",
+    "ingredients": [
+      "greek yogurt",
+      "honey",
+      "berries",
+      "granola"
+    ],
+    "steps": [
+      "Layer yogurt, fruits, granola & honey"
+    ],
+    "calories": 300,
+    "protein_g": 18,
+    "difficulty": "easy",
+    "time_mins": 5,
+    "servings": 1,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r13",
+    "title": "Aloo Paratha",
+    "cuisine": "Indian",
+    "ingredients": [
+      "wheat flour",
+      "potato",
+      "spices",
+      "ghee"
+    ],
+    "steps": [
+      "Make dough",
+      "Prepare spiced potato filling",
+      "Roll & cook paratha"
+    ],
+    "calories": 520,
+    "protein_g": 9,
+    "difficulty": "medium",
+    "time_mins": 30,
+    "servings": 2,
+    "diet": []
+  },
+  {
+    "id": "r14",
+    "title": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "ingredients": [
+      "rice",
+      "mushroom",
+      "parmesan",
+      "butter",
+      "onion",
+      "white wine"
+    ],
+    "steps": [
+      "Saut\u00e9 onion & mushroom",
+      "Cook risotto slowly adding stock",
+      "Finish with parmesan"
+    ],
+    "calories": 560,
+    "protein_g": 14,
+    "difficulty": "hard",
+    "time_mins": 45,
+    "servings": 2,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r15",
+    "title": "Shrimp Curry",
+    "cuisine": "Indian",
+    "ingredients": [
+      "shrimp",
+      "tomato",
+      "onion",
+      "garlic",
+      "spices",
+      "coconut milk"
+    ],
+    "steps": [
+      "Saut\u00e9 spices",
+      "Add shrimp & coconut milk",
+      "Simmer"
+    ],
+    "calories": 420,
+    "protein_g": 28,
+    "difficulty": "medium",
+    "time_mins": 30,
+    "servings": 2,
+    "diet": [
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r16",
+    "title": "Black Bean Burrito",
+    "cuisine": "Mexican",
+    "ingredients": [
+      "tortilla",
+      "black beans",
+      "rice",
+      "cheese",
+      "salsa",
+      "lettuce"
+    ],
+    "steps": [
+      "Warm tortilla",
+      "Fill with beans, rice & toppings",
+      "Roll up"
+    ],
+    "calories": 540,
+    "protein_g": 18,
+    "difficulty": "easy",
+    "time_mins": 20,
+    "servings": 2,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r17",
+    "title": "Avocado Toast",
+    "cuisine": "Healthy",
+    "ingredients": [
+      "bread",
+      "avocado",
+      "salt",
+      "pepper",
+      "lemon"
+    ],
+    "steps": [
+      "Toast bread",
+      "Mash avocado & season",
+      "Spread on toast"
+    ],
+    "calories": 310,
+    "protein_g": 6,
+    "difficulty": "easy",
+    "time_mins": 7,
+    "servings": 1,
+    "diet": [
+      "vegan"
+    ]
+  },
+  {
+    "id": "r18",
+    "title": "Baked Salmon",
+    "cuisine": "Seafood",
+    "ingredients": [
+      "salmon",
+      "lemon",
+      "salt",
+      "pepper",
+      "olive oil"
+    ],
+    "steps": [
+      "Season salmon",
+      "Bake until done"
+    ],
+    "calories": 400,
+    "protein_g": 34,
+    "difficulty": "medium",
+    "time_mins": 25,
+    "servings": 2,
+    "diet": [
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r19",
+    "title": "Tomato Soup",
+    "cuisine": "Comfort",
+    "ingredients": [
+      "tomato",
+      "onion",
+      "garlic",
+      "cream",
+      "salt",
+      "pepper",
+      "bread"
+    ],
+    "steps": [
+      "Cook tomatoes with aromatics",
+      "Blend & finish with cream"
+    ],
+    "calories": 250,
+    "protein_g": 5,
+    "difficulty": "easy",
+    "time_mins": 35,
+    "servings": 4,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r20",
+    "title": "Soba Noodles with Veggies",
+    "cuisine": "Asian",
+    "ingredients": [
+      "soba noodles",
+      "carrot",
+      "cucumber",
+      "soy sauce",
+      "sesame oil"
+    ],
+    "steps": [
+      "Cook noodles",
+      "Toss with julienned veg & dressing"
+    ],
+    "calories": 430,
+    "protein_g": 11,
+    "difficulty": "easy",
+    "time_mins": 20,
+    "servings": 2,
+    "diet": [
+      "vegan"
+    ]
+  }
+]
